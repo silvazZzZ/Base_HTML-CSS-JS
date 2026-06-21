@@ -1,0 +1,27 @@
+:root {
+    /* Cores */
+  --cor-branco: #fff;
+  --cor-preto: #000
+
+  /* Fontes */
+  --light: 'Poppins', sans-serif
+  --bold: 'Poppins', sans-serif
+  --book: 'Poppins', sans-serif
+
+
+   /* Layout */
+  --padding-lateral: 80px
+  --max-width: 1920px
+
+   /* Tamanhos de fonte */
+  --f0: clamp(0.5rem, 1vw, 0.7rem)
+  --f1: clamp(0.7rem, 1vw, 0.9rem)
+  --f2: clamp(0.9rem, 1vw, 1.1rem)
+  --f3: clamp(1.1rem, 1vw, 1.3rem)
+  --f4: clamp(1.3rem, 1vw, 1.5rem)
+  --f5: clamp(1.5rem, 1vw, 1.8rem)
+  --f6: clamp(1.8rem, 1vw, 2.2rem)
+  --f7: clamp(2.2rem, 1vw, 2.5rem)
+  --f8: clamp(3rem, 1vw, 4rem)
+  --f9: clamp(5rem, 15vw, 11rem)
+}
