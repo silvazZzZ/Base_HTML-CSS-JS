@@ -42,7 +42,7 @@ src/assets/images/svg/ ---> Ícones em formato SVG
 
 src/pages/index/ ---> Página inicial da landing page
 
-src/pages/sobre/ ---> "Página ""Sobre nós"" ou institucional
+src/pages/sobre/ ---> Página ""Sobre nós"" ou institucional
 
 src/pages/checkout/ --->Página de conversão / checkout
 
